@@ -1,47 +1,87 @@
-# 🤖 Dardan – The Empathetic Language Robot
+# 🤖 Dardan – The First Albanian-Speaking Robot
 
-**Dardan** is an intelligent, multilingual robot developed by **Firdeusi Dikelari** from Pogradec, designed to bridge communication gaps and support children with speech and language challenges through emotional recognition and interactive dialogue.
-
-## 🌟 Overview
-
-Dardan is more than just a robot — it's a compassionate companion built to understand and respond to human emotions. Using advanced facial recognition and natural language processing, Dardan detects emotional expressions and adapts its communication style accordingly, making it ideal for therapeutic and educational environments.
-
-## 🧠 Key Features
-
-- **Multilingual Communication**: Fluent in multiple languages, enabling broad accessibility.
-- **Emotion Detection**: Uses AI-powered facial analysis to identify emotions like happiness, sadness, confusion, and surprise.
-- **Speech Therapy Support**: Designed to help children improve verbal skills through engaging, adaptive conversations.
-- **Interactive Learning**: Encourages language development in children who are non-fluent or have communication difficulties.
-- **Friendly & Approachable Design**: Built to feel safe and welcoming, especially for young users.
-
-## 🎯 Purpose & Vision
-
-Dardan was created with a mission: **to empower children through technology**. Whether in classrooms, therapy sessions, or at home, Dardan supports inclusive communication and emotional intelligence, offering a new tool for educators, therapists, and families.
-
-Inspired by innovation and compassion, Dardan participated in the **Google AI Competition**, where it was recognized for its potential to make AI more accessible and emotionally intelligent.
-
-## 🔧 Technology Stack
-
-- **AI & Machine Learning**: Emotion recognition models, NLP pipelines
-- **Computer Vision**: Real-time facial expression analysis
-- **Robotics Platform**: Custom hardware with sensors and actuators
-- **Languages**: Python, C++, TensorFlow, OpenCV
-- **Voice Interface**: Speech-to-text and text-to-speech integration
-
-## 🚀 Future Goals
-
-- Expand language support and cultural adaptability
-- Integrate with school and therapy curricula
-- Develop open-source modules for educators and developers
-- Launch affordable versions for community use
-
-## 📢 Get Involved
-
-Dardan is an open invitation to collaborate! If you're passionate about AI, robotics, education, or accessibility, I welcome contributions, feedback, and partnerships.
-
-👉 [Contact me on GitHub](https://github.com/Firdeusi) to learn more.
+### Created by [Firdeus Dikellari](https://github.com/firdeusdikellari)
 
 ---
 
-*Created by **Firdeusi Dikelari** — Innovating at the intersection of empathy and technology.*  
-🇦🇱 Made in Pogradec, with love and code.
+## 🧠 Overview
+
+**Dardan** is a multilingual, emotionally-aware educational robot designed to support children—especially those with speech or communication challenges. It is **the first robot to speak Albanian** fluently and one of the few that merges **cultural identity with artificial intelligence**.
+
+Inspired by the ancient Illyrian tribe *Dardani*, the robot embodies not only technological progress but also the preservation and celebration of the Albanian language.
+
+---
+
+## 🎯 Purpose
+
+- Help children improve their **speech fluency** in Albanian and other languages
+- Assist children with **autism** or **speech disorders**
+- Encourage **emotional intelligence** through facial expression detection
+- Serve as a **learning companion** using natural language conversation
+
+---
+
+## 🧩 Features
+
+| Feature | Description |
+|--------|-------------|
+| 🗣️ **Multilingual** | Supports **9+ languages** including Albanian, English, Arabic, and more |
+| 😊 **Emotion Detection** | Uses computer vision to read facial expressions and adjust responses |
+| 🎙️ **Conversational AI** | Engages in open-ended dialogue with children |
+| 📚 **Educational Support** | Provides pronunciation training, cultural stories, and interactive lessons |
+| 💡 **Powered by AI** | Built with **Python**, **NLP**, **LLMs**, and **Deep Learning** |
+| 🧠 **Speech Therapy Companion** | Designed in collaboration with speech therapy techniques |
+
+---
+
+## 🛠️ Technologies Used
+
+- **Raspberry Pi 5**  
+- **Python** (PyTorch, OpenCV, DeepFace, YOLOv8, etc.)  
+- **LLMs** via [Ollama](https://ollama.com) (LLaVA, LLaMA3)  
+- **Text-to-Speech** with **Azure Cognitive Services**  
+- **Real-time camera & microphone integration**  
+- **Custom Albanian-language datasets**  
+- **Multimodal input processing** (vision + audio)
+
+---
+
+## 🌍 Why Dardan?
+
+There are thousands of robots that speak English. Very few speak **Albanian**—even fewer understand the **context, emotion, and educational needs** of Albanian-speaking children around the world.
+
+**Dardan** is not just a robot.  
+It’s a **mentor**, a **friend**, and a **cultural bridge**.
+
+---
+
+## 🧑‍🔬 Built With Passion
+
+I'm **Firdeus Dikellari**, a young researcher in **AI + cybersecurity**, currently studying **Computer Engineering & IT at CIT**. I created Dardan to combine my love for language, education, and artificial intelligence—and to give back to my roots.
+
+If you're a researcher, educator, or developer interested in **assistive robotics**, **speech therapy**, or **Albanian-language AI**, feel free to [connect with me](https://www.linkedin.com/in/firdeusdikellari/).
+
+---
+
+## 📸 Media & Recognition
+
+- 📰 Featured in national and regional media ([Koha.mk](https://koha.mk/en/firdeusi-nga-pogradeci-krijon-robotin-e-quajrur-dardan-robot-qe-flet-shqip/))
+- 🏆 Submitted to Google’s **Gemini API Challenge**
+- 📺 Featured on local TV & tech community events in Albania
+
+---
+
+## 🚀 What’s Next?
+
+- 🤝 Collaboration with speech therapists and educators  
+- 🌐 Web-based interface for remote interaction  
+- 🧠 On-device LLMs for faster offline processing  
+- 🇦🇱 Expansion of Albanian-language AI resources
+
+---
+
+> “Let your roots guide your code. Let your language power your future.”  
+> — *Firdeus Dikellari*
+
+---
+
