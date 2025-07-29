@@ -54,11 +54,12 @@ If you're a researcher, educator, or developer interested in **assistive robotic
 
 ### 📺 Featured In Videos
 
-[<img src="https://img.youtube.com/vi/SLWzMsMOv4Y/0.jpg" alt="Meet Dardan" width="300"/>](https://www.youtube.com/watch?v=SLWzMsMOv4Y)  
-*Meet Dardan: The Robot Helping Kids Communicate Better!*
+[<img src="https://img.youtube.com/vi/eNBrw6uPU88/0.jpg" alt="Dardan Robot on MCN TV" width="300"/>](https://www.youtube.com/watch?v=eNBrw6uPU88)  
+*Përshëndetje Dardan! Ja si i përgjigjet roboti pyetjeve të moderatorit...*
+
 
 [<img src="https://img.youtube.com/vi/LNISub9tfQM/0.jpg" alt="Dardani Klan Kosova" width="300"/>](https://www.youtube.com/watch?v=LNISub9tfQM)  
-*Dardani, roboti që flet edhe shqip – Klan Kosova / Onair Media*
+"Dardani", roboti që flet shqip i krijuar nga Firdeus Dikellari nga Shqipëria
 
 [<img src="https://img.youtube.com/vi/3mvLaL_xMZY/0.jpg" alt="Kendveshtrim Peace TV" width="300"/>](https://www.youtube.com/watch?v=3mvLaL_xMZY)  
 *Këndvështrim – “Dardan” roboti i parë shqiptar (Peace TV)*
@@ -66,8 +67,7 @@ If you're a researcher, educator, or developer interested in **assistive robotic
 ### 🌐 Other Coverage
 
 - **Ora News (RTV Dukagjini)**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://www.youtube.com/watch?v=aFejXDi6O2A) 
-- **Klan Kosova / Onair Media**: Coverage of *speaking Albanian and 8 other languages* capabilities:contentReference[oaicite:13]{index=13}  
-
+- **EuroNews Albania**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://youtu.be/AiuGEpv2EFo?si=DiidTPfjq0ICz8Ru) 
 
 ---
 
