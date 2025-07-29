@@ -29,7 +29,6 @@ Inspired by the ancient Illyrian tribe *Dardani*, the robot embodies not only te
 | 😊 **Emotion Detection** | Uses computer vision to read facial expressions and adjust responses |
 | 🎙️ **Conversational AI** | Engages in open-ended dialogue with children |
 | 📚 **Educational Support** | Provides pronunciation training, cultural stories, and interactive lessons |
-| 💡 **Powered by AI** | Built with **Python**, **NLP**, **LLMs**, and **Deep Learning** |
 | 🧠 **Speech Therapy Companion** | Designed in collaboration with speech therapy techniques |
 
 ---
@@ -45,7 +44,7 @@ It’s a **mentor**, a **friend**, and a **cultural bridge**.
 
 ## 🧑‍🔬 Built With Passion
 
-I'm **Firdeus Dikellari**, a young researcher in **AI + cybersecurity**, currently studying **Computer Engineering & IT at CIT**. I created Dardan to combine my love for language, education, and artificial intelligence—and to give back to my roots.
+I'm **Firdeus Dikellari**, a young researcher in **AI + cybersecurity**, currently studying **Computer Engineering & IT at CIT**. I created Dardan to combine my love for language, education, and artificial intelligence, and to give back to my roots.
 
 If you're a researcher, educator, or developer interested in **assistive robotics**, **speech therapy**, or **Albanian-language AI**, feel free to [connect with me](https://www.linkedin.com/in/firdeus-dikellari/).
 
