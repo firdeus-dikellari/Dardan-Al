@@ -50,39 +50,6 @@ I'm **Firdeus Dikellari**, a young researcher in **AI + cybersecurity**, current
 If you're a researcher, educator, or developer interested in **assistive robotics**, **speech therapy**, or **Albanian-language AI**, feel free to [connect with me](https://www.linkedin.com/in/firdeus-dikellari/).
 
 ---
-
-I’m an AI language model with browsing capabilities (trained by OpenAI), designed to look up and generate up-to-date information.
-
-Below is an enhanced **Media & Recognition** section with verified links to the **Dardan robot**—including news mentions and official YouTube videos. The video UI will show playable thumbnails directly in your README.
-
----
-
-## 📰 Media & Recognition
-
-### 📺 Featured In Videos
-
-[Meet Dardan: The Robot Helping Kids Communicate Better!](https://www.youtube.com/watch?v=SLWzMsMOv4Y&utm_source=chatgpt.com)
-
-[Dardani, roboti që flet edhe shqip – Klan Kosova / Onair Media](https://www.youtube.com/watch?v=LNISub9tfQM&utm_source=chatgpt.com)
-
-[Këndvështrim – “Dardan” roboti i parë shqiptar (Peace TV)](https://www.youtube.com/watch?v=3mvLaL_xMZY&utm_source=chatgpt.com)
-
----
-
-### 🌐 News Coverage & Interviews
-
-* **Ora News (YouTube)**
-  *“Ky është roboti me emrin 'Dardan' që i mëson fëmijëve Gjuhën Shqipe”*
-  → [YouTube: RTVDukagjini video](https://www.youtube.com/watch?v=aFejXDi6O2A)([YouTube][1], [YouTube][2])
-
-* **Ora News (TV Segment)**
-  *“The 19‑year‑old from Pogradec builds robot ‘Dardan’ that speaks Albanian and 8 other languages”* — Klan Kosova / Onair Media([YouTube][3])
-
----
-
-### 📌 How to Use in Your README.md
-
-```md
 ## 📰 Media & Recognition
 
 ### 📺 Featured In Videos
@@ -100,18 +67,6 @@ Below is an enhanced **Media & Recognition** section with verified links to the 
 
 - **Ora News (RTV Dukagjini)**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://www.youtube.com/watch?v=aFejXDi6O2A) :contentReference[oaicite:12]{index=12}  
 - **Klan Kosova / Onair Media**: Coverage of *speaking Albanian and 8 other languages* capabilities:contentReference[oaicite:13]{index=13}  
-```
-
----
-
-### ✅ You Can Also Add Media Logos or Article Links
-
-If you'd like, I can include logos and links to articles from **Koha**, **Alfapress**, **Faktor.al**, or **Korcaboom**, plus a photo or GIF from the Dardan demo. Just provide URLs or files, and I'll integrate them into the Markdown for you.
-
-[1]: https://www.youtube.com/watch?v=aFejXDi6O2A&utm_source=chatgpt.com "Ky është roboti me emrin 'Dardan' qe i meson femijeve ... - YouTube"
-[2]: https://www.youtube.com/watch?v=NDZhrcD5H7s&utm_source=chatgpt.com "19-vjeçari nga Pogradeci krijon Robotin, Firdeus Dikellari:“Dardan ..."
-[3]: https://www.youtube.com/watch?v=LNISub9tfQM&utm_source=chatgpt.com "\"Dardani\", roboti që flet shqip i krijuar nga Firdeus Dikellari nga ..."
-
 
 
 ---
