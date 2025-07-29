@@ -65,7 +65,7 @@ If you're a researcher, educator, or developer interested in **assistive robotic
 
 ### 🌐 Other Coverage
 
-- **Ora News (RTV Dukagjini)**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://www.youtube.com/watch?v=aFejXDi6O2A) :contentReference[oaicite:12]{index=12}  
+- **Ora News (RTV Dukagjini)**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://www.youtube.com/watch?v=aFejXDi6O2A) 
 - **Klan Kosova / Onair Media**: Coverage of *speaking Albanian and 8 other languages* capabilities:contentReference[oaicite:13]{index=13}  
 
 
