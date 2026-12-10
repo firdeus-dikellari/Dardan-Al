@@ -1,77 +1,59 @@
-# 🤖 Dardan – The First Albanian-Speaking Robot
+# Dardan
 
-### Created by [Firdeus Dikellari](https://github.com/firdeus-dikellari)
+**The first Albanian-speaking robot: a conversational, emotion-aware robot for education and speech therapy.**
 
----
+<p align="center">
+  <img src="docs/dardan.jpg" alt="Firdeus Dikellari at a desk beside Dardan, a white humanoid robot with a screen in its chest" width="720">
+  <br>
+  <em>Firdeus Dikellari with Dardan, August 2024.</em>
+</p>
 
-## 🧠 Overview
+## Overview
 
-**Dardan** is a multilingual, emotionally-aware educational robot designed to support children, especially those with speech or communication challenges. It is **the first robot to speak Albanian** fluently and one of the few that merges **cultural identity with artificial intelligence**.
+Dardan is a multilingual educational robot built to support children, including children with autism or speech and communication difficulties. It holds open-ended conversations, adapts its responses to the child's facial expressions, and speaks more than nine languages, Albanian among them.
 
-Inspired by the ancient Illyrian tribe *Dardani*, the robot embodies not only technological progress but also the preservation and celebration of the Albanian language.
+Robots that speak English are common; one that speaks Albanian, and is built around the educational needs of Albanian-speaking children, did not exist. Dardan was created to fill that gap. Its name comes from the Dardani, an ancient Illyrian people.
 
----
+## Capabilities
 
-## 🎯 Purpose
+| Capability | Description |
+|---|---|
+| Multilingual conversation | Open-ended dialogue in 9+ languages, including Albanian, English and Arabic |
+| Emotion detection | Computer vision reads facial expressions in real time, and the robot adjusts its responses |
+| Language learning | Pronunciation practice, cultural stories and interactive lessons |
+| Speech therapy support | Exercises informed by speech therapy techniques, for children working on speech fluency |
 
-- Help children improve their **speech fluency** in Albanian and other languages
-- Assist children with **autism** or **speech disorders**
-- Encourage **emotional intelligence** through facial expression detection
-- Serve as a **learning companion** using natural language conversation
+## Intended use
 
----
+- Helping children improve speech fluency in Albanian and other languages
+- Supporting children with autism or speech disorders
+- Encouraging emotional awareness through facial-expression feedback
+- Acting as a conversational learning companion
 
-## 🧩 Features
+## Presentations
 
-| Feature | Description |
-|--------|-------------|
-| 🗣️ **Multilingual** | Supports **9+ languages** including Albanian, English, Arabic, and more |
-| 😊 **Emotion Detection** | Uses computer vision to read facial expressions and adjust responses |
-| 🎙️ **Conversational AI** | Engages in open-ended dialogue with children |
-| 📚 **Educational Support** | Provides pronunciation training, cultural stories, and interactive lessons |
-| 🧠 **Speech Therapy Companion** | Designed in collaboration with speech therapy techniques |
+- **COST Action CA19104 (a-STEP), Antwerp, October 2024.** Presented to the European network on technology for the social inclusion of autistic people and people with intellectual disability. [Action page](https://www.cost.eu/actions/CA19104/) · [AAATE News 2024–2025](https://aaate.net/wp-content/uploads/sites/12/2025/10/AAATE-News2024-25-1.pdf)
+- **FUTURE2TECH 2024, Canadian Institute of Technology, Tirana.** [CIT news](https://cit.edu.al/talent-and-innovation-at-future2tech/)
 
----
+## Media coverage
 
-## 🌍 Why Dardan?
+**Television**
 
-There are thousands of robots that speak English. None **Albanian** or even fewer understand the **context, emotion, and educational needs** of Albanian-speaking children around the world.
+- A2 CNN: [Dardan answers the presenter's questions](https://www.youtube.com/watch?v=eNBrw6uPU88)
+- A2 CNN: [The goal and the cost of building it](https://www.youtube.com/watch?v=jY2Wy9-sCdg)
+- Euronews Albania: [Dardani, roboti nga Pogradeci](https://youtu.be/AiuGEpv2EFo)
+- Klan Kosova: ["Dardani", roboti që flet shqip](https://www.youtube.com/watch?v=LNISub9tfQM)
+- TV Dukagjini: [Ky është roboti me emrin "Dardan"](https://www.youtube.com/watch?v=aFejXDi6O2A) · [Dardan teaching Albanian](https://www.youtube.com/shorts/cFgF_IM186Y)
+- Peace TV Albanian, Këndvështrim: ["Dardan", roboti i parë shqiptar](https://www.youtube.com/watch?v=3mvLaL_xMZY)
+- MCN TV, "Zgjohu me MCN" (September 2024)
 
-**Dardan** is not just a robot.  
-It’s a **mentor**, a **friend**, and a **cultural bridge**.
+**Print and online**
 
----
+- Business Magazine Albania: [Njihuni me Dardanin](https://businessmag.al/njihuni-me-dardanin-roboti-qe-ndihmon-femijet-te-mesojne-gjuhen-shqipe/) (November 2024)
+- Ora News: [19-vjeçari nga Pogradeci ndërton robotin Dardan](https://www.oranews.tv/vendi/19-vjecari-nga-pogradeci-nderton-robotin-dardan-i-cili-flet-shqip-i1179329)
 
-## 🧑‍🔬 Built With Passion
+## Author
 
-I'm **Firdeus Dikellari**, a young researcher in **AI + cybersecurity**, currently studying **Computer Engineering & IT at CIT**. I created Dardan to combine my love for language, education, and artificial intelligence, and to give back to my roots.
+Dardan was designed and built by **Firdeus Dikellari**, a security engineer and researcher in Tirana, Albania.
 
-If you're a researcher, educator, or developer interested in **assistive robotics**, **speech therapy**, or **Albanian-language AI**, feel free to [connect with me](https://www.linkedin.com/in/firdeus-dikellari/).
-
----
-## 📰 Media & Recognition
-
-### 📺 Featured In Videos
-
-[<img src="https://img.youtube.com/vi/eNBrw6uPU88/0.jpg" alt="Dardan Robot on MCN TV" width="300"/>](https://www.youtube.com/watch?v=eNBrw6uPU88)  
-*Përshëndetje Dardan! Ja si i përgjigjet roboti pyetjeve të moderatorit...*
-
-
-[<img src="https://img.youtube.com/vi/LNISub9tfQM/0.jpg" alt="Dardani Klan Kosova" width="300"/>](https://www.youtube.com/watch?v=LNISub9tfQM)  
-"Dardani", roboti që flet shqip i krijuar nga Firdeus Dikellari nga Shqipëria
-
-[<img src="https://img.youtube.com/vi/3mvLaL_xMZY/0.jpg" alt="Kendveshtrim Peace TV" width="300"/>](https://www.youtube.com/watch?v=3mvLaL_xMZY)  
-*Këndvështrim – “Dardan” roboti i parë shqiptar (Peace TV)*
-
-### 🌐 Other Coverage
-
-- **Ora News (RTV Dukagjini)**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://www.youtube.com/watch?v=aFejXDi6O2A) 
-- **EuroNews Albania**: *“Ky është roboti … që i mëson fëmijëve Gjuhën Shqipe”* — [Watch on YouTube](https://youtu.be/AiuGEpv2EFo?si=DiidTPfjq0ICz8Ru) 
-
----
-
-## 🚀 What’s Next?
-
-- 🤝 Collaboration with speech therapists and educators  
-- 🇦🇱 Expansion of Albanian-language AI resources
-
+Researchers, educators and developers working on assistive robotics, speech therapy or Albanian-language AI are welcome to get in touch on [LinkedIn](https://www.linkedin.com/in/firdeus-dikellari/).
